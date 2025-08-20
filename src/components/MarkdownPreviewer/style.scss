@@ -1,0 +1,51 @@
+.markdown-previewer {
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 12px;
+  }
+
+  &__title,
+  &__help-button {
+    margin-left: auto;
+  }
+
+  &__body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+    margin-bottom: 10px;;
+
+    @media screen and (max-width: 768px) {
+      grid-template-columns: 1fr;
+    }
+
+    .editor {
+      background-color: #1e1e1e;
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      resize: none;
+      padding: 12px;
+      box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+      &:focus {
+        outline: none;
+      }
+
+      &:read-only {
+        cursor: not-allowed;
+      }
+    }
+
+    .preview {
+      background-color: #1e1e1e;
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 0 12px;
+      box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+      height: 100%;
+    }
+  }
+}
